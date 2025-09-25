@@ -1,0 +1,1 @@
+If you want to keep the right 5 digits, left 6 digits to ".docx" of your .docx documents (the 5 digits of".docx" are not included in counting the number), or the last 7 digits including ".txt" of text documents, you can use the py codes I provided.
